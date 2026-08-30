@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "glavins-capybara",
+	"version": "${version}",
+	"name": "glavins capybara",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://github.com/Glanvin",
+		"sources": "https://github.com/Glanvin"
+	},
+	"license": "MIT",
+	"icon": "assets/glavins-capybara/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"io.glavin.capybara.GlavinsCapybara"
+		],
+		"fabric-datagen": [
+			"io.glavin.capybara.GlavinsCapybaraDataGenerator"
+		],
+		"client": [
+			"io.glavin.capybara.GlavinsCapybaraClient"
+		]
+	},
+	"mixins": [
+		"glavins-capybara.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
